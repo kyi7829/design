@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="./app-screen.css" />
+  <title>Calendar</title>
+</head>
+<body>
+  <main class="screen">
+    <div class="top">
+      <h1 class="h1">Select Dates</h1>
+      <span class="small">05 / Calendar</span>
+    </div>
+    <div class="card">
+      <h2 class="h2">September 2026</h2>
+      <div class="row" style="margin-top:8px; grid-template-columns: repeat(7, minmax(0,1fr)); gap: 6px;">
+        <span class="small">M</span><span class="small">T</span><span class="small">W</span><span class="small">T</span><span class="small">F</span><span class="small">S</span><span class="small">S</span>
+      </div>
+      <div class="row" style="margin-top:6px; grid-template-columns: repeat(7, minmax(0,1fr)); gap: 6px;">
+        <span class="small">15</span><span class="small">16</span><span class="small">17</span><span class="small">18</span><span class="small" style="background: var(--app-primary); color:#fff; border-radius:999px; text-align:center;">19</span><span class="small" style="background: var(--app-lavender); border-radius:999px; text-align:center;">20</span><span class="small">21</span>
+      </div>
+    </div>
+    <div class="card">
+      <p class="small">체크인 9/19 - 체크아웃 9/20</p>
+      <button class="btn" style="margin-top:8px; width:100%;">날짜 적용</button>
+    </div>
+    <div class="nav"><span>Home</span><span class="active">Search</span><span>Saved</span><span>My</span></div>
+  </main>
+  <script src="./app-screen.js"></script>
+</body>
+</html>

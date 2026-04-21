@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="./app-screen.css" />
+  <title>Profile</title>
+</head>
+<body>
+  <main class="screen">
+    <div class="top">
+      <h1 class="h1">My Profile</h1>
+      <span class="small">06 / Profile</span>
+    </div>
+    <div class="card" style="display:flex; gap:10px; align-items:center;">
+      <div style="width:44px; height:44px; border-radius:999px; background: var(--app-primary);"></div>
+      <div>
+        <p style="margin:0; font-size:13px; font-weight:700;">YeongIn Kim</p>
+        <p class="small" style="margin-top:2px;">@nomdesign</p>
+      </div>
+    </div>
+    <div class="list">
+      <div class="item"><span>예약 내역</span><span>></span></div>
+      <div class="item"><span>결제 수단</span><span>></span></div>
+      <div class="item"><span>알림 설정</span><span>></span></div>
+      <div class="item"><span>도움말</span><span>></span></div>
+    </div>
+    <div class="card" style="background: color-mix(in oklab, var(--app-danger) 8%, #fff 92%); border-color: color-mix(in oklab, var(--app-danger) 24%, #fff 76%);">
+      <p style="margin:0; font-size:11px; color: color-mix(in oklab, var(--app-danger) 70%, #2b2b2b 30%);">로그아웃 전에 동기화 상태를 확인하세요.</p>
+    </div>
+    <div class="nav"><span>Home</span><span>Search</span><span>Saved</span><span class="active">My</span></div>
+  </main>
+  <script src="./app-screen.js"></script>
+</body>
+</html>

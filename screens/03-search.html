@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="./app-screen.css" />
+  <title>Search</title>
+</head>
+<body>
+  <main class="screen">
+    <div class="top">
+      <h1 class="h1">Search</h1>
+      <span class="small">03 / Search</span>
+    </div>
+    <input class="input" placeholder="강릉, 제주, 부산..." />
+    <div class="row" style="grid-template-columns: repeat(3, minmax(0,1fr));">
+      <span class="pill" style="text-align:center;">호텔</span>
+      <span class="pill" style="text-align:center;">리조트</span>
+      <span class="pill" style="text-align:center;">풀빌라</span>
+    </div>
+    <div class="list">
+      <div class="item"><span>Ocean View Hotel</span><span class="dot"></span></div>
+      <div class="item"><span>River Side Stay</span><span class="dot" style="background: var(--app-primary);"></span></div>
+      <div class="item"><span>City Loft</span><span class="dot" style="background: var(--app-danger);"></span></div>
+      <div class="item"><span>Forest Cabin</span><span class="dot"></span></div>
+    </div>
+    <div class="nav"><span>Home</span><span class="active">Search</span><span>Saved</span><span>My</span></div>
+  </main>
+  <script src="./app-screen.js"></script>
+</body>
+</html>
